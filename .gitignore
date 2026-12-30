@@ -127,3 +127,14 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+djangoenv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+.env
+.DS_Store
+*.swp
+*.swo
+node_modules/
+build/
